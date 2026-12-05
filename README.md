@@ -1,5 +1,5 @@
 # Qwen4-35B-A3B UD-Q4_K_XL Pagoda Benchmark (Unsloth)
-Pagoda Benchmark to test the MoE model Qwen4-35B-A3B Quantized at UD-Q4_K_XL running with Unsloth.
+Pagoda Benchmark to test the MoE model Qwen4-35B-A3B (high) quantized at UD-Q4_K_XL running with Unsloth.
 
 > Design and create a very creative, elaborate, and detailed voxel art scene of a pagoda in a beautiful garden with trees, including some cherry blossoms. Make the scene impressive and varied and use colorful voxels. Use whatever libraries to get this done but make sure I can paste it all into a single HTML file.
 
