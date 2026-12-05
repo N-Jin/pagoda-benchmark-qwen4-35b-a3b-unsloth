@@ -12,9 +12,9 @@ Pagoda Benchmark to test the MoE model Qwen4-35B-A3B (high) quantized at UD-Q4_K
 Windows 11 25H2
 
 ## Results
-Done in 9m 45s with 43.6 tok/s
-Prompt-speed: 83.9 tok/s
-30.1k Tokens total
+Done in 9m 45s with 43.6 tok/s \
+Prompt-speed: 83.9 tok/s \
+30.1k Tokens total \
 Time to first token: 865ms
 
 ![Pagoda](pagoda-qwen4.png)
