@@ -14,7 +14,7 @@ Windows 11 25H2
 ## Results
 Done in 9m 45s with 43.6 tok/s \
 Prompt-speed: 83.9 tok/s \
-30.1k Tokens total \
+30.1k of 73.0k Tokens used \
 Time to first token: 865ms
 
 ![Pagoda](pagoda-qwen4.png)
